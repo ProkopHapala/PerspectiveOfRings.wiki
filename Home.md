@@ -17,6 +17,8 @@ From human scientific disciplines and techniques are important these: filed emis
 
 replicatiors are very important 
 
+[[Minimal replicator]]
+
 
 
 
